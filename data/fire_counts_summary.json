@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-11-28T05:56:24.370921Z",
-  "total_fire_count": 401,
+  "last_updated": "2026-11-28T19:27:45.122037Z",
+  "total_fire_count": 419,
   "date_range": {
     "start": "2026-11-21",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "top_districts": [
     {
       "state": "Punjab",
       "district": "Fazilka",
-      "total_fires": 69
+      "total_fires": 71
     },
     {
       "state": "Punjab",
       "district": "Sri Muktsar Sahib",
-      "total_fires": 33
+      "total_fires": 34
     },
     {
       "state": "Punjab",
@@ -29,7 +29,7 @@
     {
       "state": "Punjab",
       "district": "Sangrur",
-      "total_fires": 24
+      "total_fires": 26
     },
     {
       "state": "Haryana",
@@ -42,13 +42,13 @@
       "total_fires": 22
     },
     {
-      "state": "Haryana",
-      "district": "Jhajjar",
-      "total_fires": 17
-    },
-    {
       "state": "Punjab",
       "district": "Bathinda",
+      "total_fires": 18
+    },
+    {
+      "state": "Haryana",
+      "district": "Jhajjar",
       "total_fires": 17
     },
     {
@@ -59,11 +59,16 @@
     {
       "state": "Haryana",
       "district": "Sirsa",
-      "total_fires": 12
+      "total_fires": 13
     },
     {
       "state": "Punjab",
       "district": "Amritsar",
+      "total_fires": 12
+    },
+    {
+      "state": "Punjab",
+      "district": "Jalandhar",
       "total_fires": 10
     },
     {
@@ -73,23 +78,18 @@
     },
     {
       "state": "Punjab",
+      "district": "Firozpur",
+      "total_fires": 10
+    },
+    {
+      "state": "Punjab",
       "district": "Patiala",
       "total_fires": 10
     },
     {
       "state": "Punjab",
-      "district": "Firozpur",
-      "total_fires": 9
-    },
-    {
-      "state": "Punjab",
       "district": "Mansa",
       "total_fires": 9
-    },
-    {
-      "state": "Punjab",
-      "district": "Jalandhar",
-      "total_fires": 8
     },
     {
       "state": "Haryana",
@@ -108,7 +108,7 @@
     }
   ],
   "state_totals": {
-    "punjab": 258,
-    "haryana": 143
+    "punjab": 271,
+    "haryana": 148
   }
 }
