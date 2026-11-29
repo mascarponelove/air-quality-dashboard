@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T19:27:45.122037Z",
-  "total_fire_count": 419,
+  "last_updated": "2026-11-29T05:07:50.023710Z",
+  "total_fire_count": 443,
   "date_range": {
     "start": "2026-11-21",
     "end": "2026-11-28"
@@ -9,7 +9,7 @@
     {
       "state": "Punjab",
       "district": "Fazilka",
-      "total_fires": 71
+      "total_fires": 72
     },
     {
       "state": "Punjab",
@@ -22,18 +22,23 @@
       "total_fires": 27
     },
     {
-      "state": "Haryana",
-      "district": "Hisar",
-      "total_fires": 26
-    },
-    {
       "state": "Punjab",
       "district": "Sangrur",
       "total_fires": 26
     },
     {
       "state": "Haryana",
+      "district": "Hisar",
+      "total_fires": 26
+    },
+    {
+      "state": "Haryana",
       "district": "Rohtak",
+      "total_fires": 24
+    },
+    {
+      "state": "Punjab",
+      "district": "Bathinda",
       "total_fires": 23
     },
     {
@@ -42,14 +47,14 @@
       "total_fires": 22
     },
     {
-      "state": "Punjab",
-      "district": "Bathinda",
-      "total_fires": 18
+      "state": "Haryana",
+      "district": "Sirsa",
+      "total_fires": 19
     },
     {
       "state": "Haryana",
       "district": "Jhajjar",
-      "total_fires": 17
+      "total_fires": 18
     },
     {
       "state": "Haryana",
@@ -57,8 +62,8 @@
       "total_fires": 16
     },
     {
-      "state": "Haryana",
-      "district": "Sirsa",
+      "state": "Punjab",
+      "district": "Patiala",
       "total_fires": 13
     },
     {
@@ -69,7 +74,7 @@
     {
       "state": "Punjab",
       "district": "Jalandhar",
-      "total_fires": 10
+      "total_fires": 11
     },
     {
       "state": "Haryana",
@@ -83,18 +88,8 @@
     },
     {
       "state": "Punjab",
-      "district": "Patiala",
-      "total_fires": 10
-    },
-    {
-      "state": "Punjab",
       "district": "Mansa",
-      "total_fires": 9
-    },
-    {
-      "state": "Haryana",
-      "district": "Bhiwani",
-      "total_fires": 8
+      "total_fires": 10
     },
     {
       "state": "Haryana",
@@ -103,12 +98,17 @@
     },
     {
       "state": "Haryana",
+      "district": "Bhiwani",
+      "total_fires": 8
+    },
+    {
+      "state": "Haryana",
       "district": "Fatehabad",
-      "total_fires": 7
+      "total_fires": 8
     }
   ],
   "state_totals": {
-    "punjab": 271,
-    "haryana": 148
+    "punjab": 285,
+    "haryana": 158
   }
 }
