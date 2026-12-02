@@ -1,55 +1,35 @@
 {
-  "last_updated": "2026-12-01T00:50:23.321123Z",
-  "total_fire_count": 389,
+  "last_updated": "2026-12-02T09:58:40.319688Z",
+  "total_fire_count": 255,
   "date_range": {
-    "start": "2026-11-23",
-    "end": "2026-11-30"
+    "start": "2026-11-25",
+    "end": "2026-12-01"
   },
   "top_districts": [
     {
-      "state": "Punjab",
-      "district": "Fazilka",
-      "total_fires": 50
-    },
-    {
-      "state": "Punjab",
-      "district": "Sri Muktsar Sahib",
-      "total_fires": 31
-    },
-    {
       "state": "Haryana",
       "district": "Hisar",
-      "total_fires": 28
-    },
-    {
-      "state": "Punjab",
-      "district": "Ludhiana",
-      "total_fires": 25
-    },
-    {
-      "state": "Punjab",
-      "district": "Bathinda",
       "total_fires": 23
     },
     {
       "state": "Punjab",
-      "district": "Sangrur",
+      "district": "Fazilka",
       "total_fires": 22
     },
     {
       "state": "Haryana",
       "district": "Jhajjar",
-      "total_fires": 22
-    },
-    {
-      "state": "Haryana",
-      "district": "Sirsa",
       "total_fires": 19
     },
     {
       "state": "Haryana",
-      "district": "Rohtak",
-      "total_fires": 16
+      "district": "Sirsa",
+      "total_fires": 15
+    },
+    {
+      "state": "Punjab",
+      "district": "Sri Muktsar Sahib",
+      "total_fires": 15
     },
     {
       "state": "Punjab",
@@ -58,42 +38,42 @@
     },
     {
       "state": "Punjab",
-      "district": "Moga",
+      "district": "Bathinda",
       "total_fires": 14
     },
     {
       "state": "Haryana",
-      "district": "Sonipat",
+      "district": "Rohtak",
+      "total_fires": 14
+    },
+    {
+      "state": "Punjab",
+      "district": "Sangrur",
       "total_fires": 12
-    },
-    {
-      "state": "Punjab",
-      "district": "Firozpur",
-      "total_fires": 11
-    },
-    {
-      "state": "Punjab",
-      "district": "Jalandhar",
-      "total_fires": 11
-    },
-    {
-      "state": "Punjab",
-      "district": "Amritsar",
-      "total_fires": 10
-    },
-    {
-      "state": "Haryana",
-      "district": "Panipat",
-      "total_fires": 9
-    },
-    {
-      "state": "Punjab",
-      "district": "Mansa",
-      "total_fires": 8
     },
     {
       "state": "Haryana",
       "district": "Faridabad",
+      "total_fires": 10
+    },
+    {
+      "state": "Punjab",
+      "district": "Jalandhar",
+      "total_fires": 9
+    },
+    {
+      "state": "Punjab",
+      "district": "Ludhiana",
+      "total_fires": 9
+    },
+    {
+      "state": "Punjab",
+      "district": "Amritsar",
+      "total_fires": 8
+    },
+    {
+      "state": "Haryana",
+      "district": "Sonipat",
       "total_fires": 8
     },
     {
@@ -102,13 +82,33 @@
       "total_fires": 7
     },
     {
+      "state": "Punjab",
+      "district": "Moga",
+      "total_fires": 6
+    },
+    {
       "state": "Haryana",
       "district": "Jind",
-      "total_fires": 7
+      "total_fires": 6
+    },
+    {
+      "state": "Punjab",
+      "district": "Mansa",
+      "total_fires": 5
+    },
+    {
+      "state": "Punjab",
+      "district": "Sahibzada Ajit Singh Nag*",
+      "total_fires": 4
+    },
+    {
+      "state": "Haryana",
+      "district": "Bhiwani",
+      "total_fires": 4
     }
   ],
   "state_totals": {
-    "punjab": 242,
-    "haryana": 147
+    "punjab": 133,
+    "haryana": 122
   }
 }
