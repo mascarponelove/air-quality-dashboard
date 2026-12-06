@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T19:46:38.387710Z",
-  "total_fire_count": 134,
+  "last_updated": "2026-12-06T05:25:30.441169Z",
+  "total_fire_count": 138,
   "date_range": {
     "start": "2026-11-28",
     "end": "2026-12-05"
@@ -9,17 +9,17 @@
     {
       "state": "Haryana",
       "district": "Jhajjar",
-      "total_fires": 15
-    },
-    {
-      "state": "Haryana",
-      "district": "Hisar",
-      "total_fires": 12
+      "total_fires": 16
     },
     {
       "state": "Haryana",
       "district": "Faridabad",
-      "total_fires": 12
+      "total_fires": 14
+    },
+    {
+      "state": "Haryana",
+      "district": "Hisar",
+      "total_fires": 13
     },
     {
       "state": "Punjab",
@@ -109,6 +109,6 @@
   ],
   "state_totals": {
     "punjab": 50,
-    "haryana": 84
+    "haryana": 88
   }
 }
