@@ -1,25 +1,25 @@
 {
-  "last_updated": "2026-12-08T22:57:49.705672Z",
-  "total_fire_count": 96,
+  "last_updated": "2026-12-09T09:07:05.765245Z",
+  "total_fire_count": 87,
   "date_range": {
-    "start": "2026-12-01",
+    "start": "2026-12-02",
     "end": "2026-12-08"
   },
   "top_districts": [
     {
       "state": "Haryana",
-      "district": "Faridabad",
+      "district": "Jhajjar",
       "total_fires": 14
     },
     {
       "state": "Haryana",
-      "district": "Jhajjar",
-      "total_fires": 13
+      "district": "Faridabad",
+      "total_fires": 12
     },
     {
-      "state": "Haryana",
-      "district": "Karnal",
-      "total_fires": 6
+      "state": "Punjab",
+      "district": "Fazilka",
+      "total_fires": 7
     },
     {
       "state": "Haryana",
@@ -28,7 +28,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Rohtak",
+      "district": "Karnal",
       "total_fires": 6
     },
     {
@@ -38,13 +38,8 @@
     },
     {
       "state": "Haryana",
-      "district": "Jind",
+      "district": "Rohtak",
       "total_fires": 5
-    },
-    {
-      "state": "Punjab",
-      "district": "Jalandhar",
-      "total_fires": 4
     },
     {
       "state": "Haryana",
@@ -53,17 +48,12 @@
     },
     {
       "state": "Haryana",
+      "district": "Jind",
+      "total_fires": 4
+    },
+    {
+      "state": "Haryana",
       "district": "Palwal",
-      "total_fires": 3
-    },
-    {
-      "state": "Punjab",
-      "district": "Sahibzada Ajit Singh Nag*",
-      "total_fires": 3
-    },
-    {
-      "state": "Punjab",
-      "district": "Gurdaspur",
       "total_fires": 3
     },
     {
@@ -72,23 +62,8 @@
       "total_fires": 3
     },
     {
-      "state": "Punjab",
-      "district": "Fazilka",
-      "total_fires": 2
-    },
-    {
-      "state": "Punjab",
-      "district": "Patiala",
-      "total_fires": 2
-    },
-    {
-      "state": "Punjab",
-      "district": "Sri Muktsar Sahib",
-      "total_fires": 2
-    },
-    {
-      "state": "Punjab",
-      "district": "Sangrur",
+      "state": "Haryana",
+      "district": "Fatehabad",
       "total_fires": 2
     },
     {
@@ -97,18 +72,43 @@
       "total_fires": 2
     },
     {
-      "state": "Haryana",
-      "district": "Fatehabad",
+      "state": "Punjab",
+      "district": "Jalandhar",
       "total_fires": 2
     },
     {
       "state": "Punjab",
-      "district": "Rupnagar",
+      "district": "Sahibzada Ajit Singh Nag*",
+      "total_fires": 2
+    },
+    {
+      "state": "Haryana",
+      "district": "Kaithal",
+      "total_fires": 1
+    },
+    {
+      "state": "Haryana",
+      "district": "Bhiwani",
+      "total_fires": 1
+    },
+    {
+      "state": "Punjab",
+      "district": "Fatehgarh Sahib",
+      "total_fires": 1
+    },
+    {
+      "state": "Punjab",
+      "district": "Amritsar",
+      "total_fires": 1
+    },
+    {
+      "state": "Haryana",
+      "district": "Yamunanagar",
       "total_fires": 1
     }
   ],
   "state_totals": {
-    "punjab": 24,
-    "haryana": 72
+    "punjab": 18,
+    "haryana": 69
   }
 }
