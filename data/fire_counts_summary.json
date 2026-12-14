@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-13T03:44:56.001696Z",
-  "total_fire_count": 95,
+  "last_updated": "2026-12-14T03:04:00.484827Z",
+  "total_fire_count": 99,
   "date_range": {
-    "start": "2026-12-05",
-    "end": "2026-12-12"
+    "start": "2026-12-06",
+    "end": "2026-12-13"
   },
   "top_districts": [
     {
@@ -19,7 +19,7 @@
     {
       "state": "Haryana",
       "district": "Hisar",
-      "total_fires": 9
+      "total_fires": 7
     },
     {
       "state": "Punjab",
@@ -28,8 +28,13 @@
     },
     {
       "state": "Haryana",
-      "district": "Faridabad",
+      "district": "Panipat",
       "total_fires": 7
+    },
+    {
+      "state": "Haryana",
+      "district": "Faridabad",
+      "total_fires": 6
     },
     {
       "state": "Haryana",
@@ -48,18 +53,13 @@
     },
     {
       "state": "Punjab",
-      "district": "Sri Muktsar Sahib",
+      "district": "Bathinda",
       "total_fires": 3
     },
     {
-      "state": "Haryana",
-      "district": "Panipat",
-      "total_fires": 2
-    },
-    {
-      "state": "Haryana",
-      "district": "Gurugram",
-      "total_fires": 2
+      "state": "Punjab",
+      "district": "Sri Muktsar Sahib",
+      "total_fires": 3
     },
     {
       "state": "Punjab",
@@ -69,6 +69,11 @@
     {
       "state": "Punjab",
       "district": "Sahibzada Ajit Singh Nag*",
+      "total_fires": 2
+    },
+    {
+      "state": "Haryana",
+      "district": "Gurugram",
       "total_fires": 2
     },
     {
@@ -88,17 +93,12 @@
     },
     {
       "state": "Haryana",
-      "district": "Fatehabad",
-      "total_fires": 1
-    },
-    {
-      "state": "Haryana",
       "district": "Kaithal",
       "total_fires": 1
     },
     {
       "state": "Haryana",
-      "district": "Sirsa",
+      "district": "Fatehabad",
       "total_fires": 1
     },
     {
@@ -108,7 +108,7 @@
     }
   ],
   "state_totals": {
-    "punjab": 38,
-    "haryana": 57
+    "punjab": 40,
+    "haryana": 59
   }
 }
