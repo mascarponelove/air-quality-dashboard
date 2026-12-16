@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-16T05:30:02.727417Z",
-  "total_fire_count": 83,
+  "last_updated": "2026-12-16T20:42:17.324555Z",
+  "total_fire_count": 79,
   "date_range": {
-    "start": "2026-12-08",
-    "end": "2026-12-15"
+    "start": "2026-12-09",
+    "end": "2026-12-16"
   },
   "top_districts": [
     {
@@ -14,21 +14,21 @@
     {
       "state": "Haryana",
       "district": "Jhajjar",
-      "total_fires": 13
+      "total_fires": 11
     },
     {
       "state": "Haryana",
       "district": "Panipat",
-      "total_fires": 9
-    },
-    {
-      "state": "Haryana",
-      "district": "Faridabad",
-      "total_fires": 6
+      "total_fires": 10
     },
     {
       "state": "Haryana",
       "district": "Hisar",
+      "total_fires": 7
+    },
+    {
+      "state": "Haryana",
+      "district": "Faridabad",
       "total_fires": 6
     },
     {
@@ -37,18 +37,13 @@
       "total_fires": 5
     },
     {
-      "state": "Punjab",
-      "district": "Fazilka",
-      "total_fires": 5
+      "state": "Haryana",
+      "district": "Sonipat",
+      "total_fires": 3
     },
     {
       "state": "Punjab",
       "district": "Sri Muktsar Sahib",
-      "total_fires": 3
-    },
-    {
-      "state": "Haryana",
-      "district": "Sonipat",
       "total_fires": 3
     },
     {
@@ -58,17 +53,27 @@
     },
     {
       "state": "Haryana",
+      "district": "Ambala",
+      "total_fires": 2
+    },
+    {
+      "state": "Punjab",
+      "district": "Jalandhar",
+      "total_fires": 2
+    },
+    {
+      "state": "Haryana",
       "district": "Panchkula",
       "total_fires": 2
     },
     {
-      "state": "Haryana",
-      "district": "Palwal",
+      "state": "Punjab",
+      "district": "Amritsar",
       "total_fires": 2
     },
     {
-      "state": "Haryana",
-      "district": "Ambala",
+      "state": "Punjab",
+      "district": "Firozpur",
       "total_fires": 2
     },
     {
@@ -78,17 +83,12 @@
     },
     {
       "state": "Haryana",
-      "district": "Kaithal",
+      "district": "Palwal",
       "total_fires": 1
     },
     {
       "state": "Haryana",
       "district": "Sirsa",
-      "total_fires": 1
-    },
-    {
-      "state": "Haryana",
-      "district": "Karnal",
       "total_fires": 1
     },
     {
@@ -103,12 +103,12 @@
     },
     {
       "state": "Punjab",
-      "district": "Amritsar",
+      "district": "Kapurthala",
       "total_fires": 1
     }
   ],
   "state_totals": {
-    "punjab": 32,
-    "haryana": 51
+    "punjab": 31,
+    "haryana": 48
   }
 }
