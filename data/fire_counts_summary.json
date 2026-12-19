@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-19T03:35:37.951740Z",
+  "last_updated": "2026-12-19T16:25:41.801442Z",
   "total_fire_count": 114,
   "date_range": {
-    "start": "2026-12-11",
-    "end": "2026-12-18"
+    "start": "2026-12-12",
+    "end": "2026-12-19"
   },
   "top_districts": [
     {
       "state": "Haryana",
       "district": "Jhajjar",
-      "total_fires": 16
+      "total_fires": 17
     },
     {
       "state": "Punjab",
@@ -29,12 +29,17 @@
     {
       "state": "Haryana",
       "district": "Hisar",
-      "total_fires": 8
+      "total_fires": 6
     },
     {
       "state": "Punjab",
       "district": "Bathinda",
-      "total_fires": 7
+      "total_fires": 6
+    },
+    {
+      "state": "Punjab",
+      "district": "Kapurthala",
+      "total_fires": 5
     },
     {
       "state": "Haryana",
@@ -42,18 +47,18 @@
       "total_fires": 5
     },
     {
-      "state": "Punjab",
-      "district": "Hoshiarpur",
-      "total_fires": 4
-    },
-    {
       "state": "Haryana",
       "district": "Mahendragarh",
       "total_fires": 4
     },
     {
-      "state": "Haryana",
-      "district": "Kurukshetra",
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "total_fires": 4
+    },
+    {
+      "state": "Punjab",
+      "district": "Sri Muktsar Sahib",
       "total_fires": 3
     },
     {
@@ -63,18 +68,13 @@
     },
     {
       "state": "Punjab",
-      "district": "Sri Muktsar Sahib",
-      "total_fires": 3
-    },
-    {
-      "state": "Punjab",
       "district": "Jalandhar",
       "total_fires": 3
     },
     {
-      "state": "Punjab",
-      "district": "Kapurthala",
-      "total_fires": 2
+      "state": "Haryana",
+      "district": "Kurukshetra",
+      "total_fires": 3
     },
     {
       "state": "Punjab",
@@ -88,12 +88,12 @@
     },
     {
       "state": "Haryana",
-      "district": "Rohtak",
+      "district": "Ambala",
       "total_fires": 2
     },
     {
       "state": "Haryana",
-      "district": "Ambala",
+      "district": "Rohtak",
       "total_fires": 2
     },
     {
@@ -108,7 +108,7 @@
     }
   ],
   "state_totals": {
-    "punjab": 44,
-    "haryana": 70
+    "punjab": 45,
+    "haryana": 69
   }
 }
