@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-18T17:17:01.196691Z",
-  "total_fire_count": 108,
+  "last_updated": "2026-12-19T03:35:37.951740Z",
+  "total_fire_count": 114,
   "date_range": {
     "start": "2026-12-11",
     "end": "2026-12-18"
   },
   "top_districts": [
     {
+      "state": "Haryana",
+      "district": "Jhajjar",
+      "total_fires": 16
+    },
+    {
       "state": "Punjab",
       "district": "Mansa",
       "total_fires": 15
-    },
-    {
-      "state": "Haryana",
-      "district": "Jhajjar",
-      "total_fires": 14
     },
     {
       "state": "Haryana",
@@ -29,12 +29,12 @@
     {
       "state": "Haryana",
       "district": "Hisar",
-      "total_fires": 7
+      "total_fires": 8
     },
     {
       "state": "Punjab",
       "district": "Bathinda",
-      "total_fires": 6
+      "total_fires": 7
     },
     {
       "state": "Haryana",
@@ -52,6 +52,16 @@
       "total_fires": 4
     },
     {
+      "state": "Haryana",
+      "district": "Kurukshetra",
+      "total_fires": 3
+    },
+    {
+      "state": "Punjab",
+      "district": "Amritsar",
+      "total_fires": 3
+    },
+    {
       "state": "Punjab",
       "district": "Sri Muktsar Sahib",
       "total_fires": 3
@@ -59,11 +69,6 @@
     {
       "state": "Punjab",
       "district": "Jalandhar",
-      "total_fires": 3
-    },
-    {
-      "state": "Punjab",
-      "district": "Amritsar",
       "total_fires": 3
     },
     {
@@ -83,12 +88,12 @@
     },
     {
       "state": "Haryana",
-      "district": "Ambala",
+      "district": "Rohtak",
       "total_fires": 2
     },
     {
       "state": "Haryana",
-      "district": "Rohtak",
+      "district": "Ambala",
       "total_fires": 2
     },
     {
@@ -98,17 +103,12 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Jind",
       "total_fires": 2
-    },
-    {
-      "state": "Haryana",
-      "district": "Yamunanagar",
-      "total_fires": 1
     }
   ],
   "state_totals": {
-    "punjab": 43,
-    "haryana": 65
+    "punjab": 44,
+    "haryana": 70
   }
 }
