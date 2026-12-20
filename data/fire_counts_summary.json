@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T16:25:41.801442Z",
-  "total_fire_count": 114,
+  "last_updated": "2026-12-20T03:18:04.615511Z",
+  "total_fire_count": 116,
   "date_range": {
     "start": "2026-12-12",
     "end": "2026-12-19"
@@ -9,7 +9,7 @@
     {
       "state": "Haryana",
       "district": "Jhajjar",
-      "total_fires": 17
+      "total_fires": 18
     },
     {
       "state": "Punjab",
@@ -37,19 +37,14 @@
       "total_fires": 6
     },
     {
-      "state": "Punjab",
-      "district": "Kapurthala",
-      "total_fires": 5
-    },
-    {
       "state": "Haryana",
       "district": "Sonipat",
       "total_fires": 5
     },
     {
-      "state": "Haryana",
-      "district": "Mahendragarh",
-      "total_fires": 4
+      "state": "Punjab",
+      "district": "Kapurthala",
+      "total_fires": 5
     },
     {
       "state": "Punjab",
@@ -57,8 +52,13 @@
       "total_fires": 4
     },
     {
-      "state": "Punjab",
-      "district": "Sri Muktsar Sahib",
+      "state": "Haryana",
+      "district": "Mahendragarh",
+      "total_fires": 4
+    },
+    {
+      "state": "Haryana",
+      "district": "Kurukshetra",
       "total_fires": 3
     },
     {
@@ -68,22 +68,27 @@
     },
     {
       "state": "Punjab",
+      "district": "Sri Muktsar Sahib",
+      "total_fires": 3
+    },
+    {
+      "state": "Punjab",
       "district": "Jalandhar",
       "total_fires": 3
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Rohtak",
       "total_fires": 3
     },
     {
       "state": "Punjab",
-      "district": "Gurdaspur",
+      "district": "Firozpur",
       "total_fires": 2
     },
     {
-      "state": "Punjab",
-      "district": "Firozpur",
+      "state": "Haryana",
+      "district": "Jind",
       "total_fires": 2
     },
     {
@@ -93,22 +98,17 @@
     },
     {
       "state": "Haryana",
-      "district": "Rohtak",
-      "total_fires": 2
-    },
-    {
-      "state": "Haryana",
       "district": "Panchkula",
       "total_fires": 2
     },
     {
-      "state": "Haryana",
-      "district": "Jind",
+      "state": "Punjab",
+      "district": "Gurdaspur",
       "total_fires": 2
     }
   ],
   "state_totals": {
     "punjab": 45,
-    "haryana": 69
+    "haryana": 71
   }
 }
