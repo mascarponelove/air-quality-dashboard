@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T16:41:14.392054Z",
+  "last_updated": "2026-12-21T03:39:46.952579Z",
   "total_fire_count": 92,
   "date_range": {
     "start": "2026-12-13",
@@ -27,13 +27,13 @@
       "total_fires": 6
     },
     {
-      "state": "Punjab",
-      "district": "Kapurthala",
+      "state": "Haryana",
+      "district": "Sonipat",
       "total_fires": 5
     },
     {
-      "state": "Haryana",
-      "district": "Sonipat",
+      "state": "Punjab",
+      "district": "Kapurthala",
       "total_fires": 5
     },
     {
@@ -52,8 +52,8 @@
       "total_fires": 4
     },
     {
-      "state": "Haryana",
-      "district": "Rohtak",
+      "state": "Punjab",
+      "district": "Jalandhar",
       "total_fires": 3
     },
     {
@@ -62,8 +62,8 @@
       "total_fires": 3
     },
     {
-      "state": "Punjab",
-      "district": "Jalandhar",
+      "state": "Haryana",
+      "district": "Rohtak",
       "total_fires": 3
     },
     {
@@ -77,8 +77,8 @@
       "total_fires": 2
     },
     {
-      "state": "Punjab",
-      "district": "Firozpur",
+      "state": "Haryana",
+      "district": "Jind",
       "total_fires": 2
     },
     {
@@ -92,18 +92,18 @@
       "total_fires": 2
     },
     {
-      "state": "Haryana",
-      "district": "Jind",
+      "state": "Punjab",
+      "district": "Firozpur",
       "total_fires": 2
     },
     {
       "state": "Haryana",
-      "district": "Yamunanagar",
+      "district": "Bhiwani",
       "total_fires": 1
     },
     {
       "state": "Haryana",
-      "district": "Bhiwani",
+      "district": "Gurugram",
       "total_fires": 1
     }
   ],
