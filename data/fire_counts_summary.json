@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T18:34:26.313329Z",
-  "total_fire_count": 101,
+  "last_updated": "2026-12-24T04:37:08.776971Z",
+  "total_fire_count": 102,
   "date_range": {
     "start": "2026-12-16",
     "end": "2026-12-23"
@@ -38,13 +38,13 @@
     },
     {
       "state": "Haryana",
-      "district": "Rohtak",
+      "district": "Panipat",
       "total_fires": 6
     },
     {
       "state": "Haryana",
-      "district": "Panipat",
-      "total_fires": 5
+      "district": "Rohtak",
+      "total_fires": 6
     },
     {
       "state": "Punjab",
@@ -109,6 +109,6 @@
   ],
   "state_totals": {
     "punjab": 42,
-    "haryana": 59
+    "haryana": 60
   }
 }
