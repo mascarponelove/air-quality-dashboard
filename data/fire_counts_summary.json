@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T18:13:51.166505Z",
-  "total_fire_count": 86,
+  "last_updated": "2026-12-26T04:14:38.127939Z",
+  "total_fire_count": 92,
   "date_range": {
     "start": "2026-12-18",
     "end": "2026-12-25"
@@ -9,7 +9,7 @@
     {
       "state": "Haryana",
       "district": "Jhajjar",
-      "total_fires": 12
+      "total_fires": 13
     },
     {
       "state": "Punjab",
@@ -29,16 +29,16 @@
     {
       "state": "Haryana",
       "district": "Faridabad",
-      "total_fires": 6
-    },
-    {
-      "state": "Haryana",
-      "district": "Hisar",
-      "total_fires": 5
+      "total_fires": 8
     },
     {
       "state": "Punjab",
       "district": "Kapurthala",
+      "total_fires": 5
+    },
+    {
+      "state": "Haryana",
+      "district": "Hisar",
       "total_fires": 5
     },
     {
@@ -49,7 +49,7 @@
     {
       "state": "Haryana",
       "district": "Sonipat",
-      "total_fires": 3
+      "total_fires": 4
     },
     {
       "state": "Haryana",
@@ -87,13 +87,13 @@
       "total_fires": 2
     },
     {
-      "state": "Punjab",
-      "district": "Amritsar",
-      "total_fires": 1
+      "state": "Haryana",
+      "district": "Gurugram",
+      "total_fires": 2
     },
     {
       "state": "Punjab",
-      "district": "Fazilka",
+      "district": "Amritsar",
       "total_fires": 1
     },
     {
@@ -102,13 +102,13 @@
       "total_fires": 1
     },
     {
-      "state": "Haryana",
-      "district": "Panchkula",
+      "state": "Punjab",
+      "district": "Fazilka",
       "total_fires": 1
     }
   ],
   "state_totals": {
     "punjab": 34,
-    "haryana": 52
+    "haryana": 58
   }
 }
