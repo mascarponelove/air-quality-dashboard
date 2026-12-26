@@ -1,35 +1,35 @@
 {
-  "last_updated": "2026-12-26T04:14:38.127939Z",
-  "total_fire_count": 92,
+  "last_updated": "2026-12-26T17:14:31.404832Z",
+  "total_fire_count": 81,
   "date_range": {
-    "start": "2026-12-18",
-    "end": "2026-12-25"
+    "start": "2026-12-19",
+    "end": "2026-12-26"
   },
   "top_districts": [
     {
       "state": "Haryana",
       "district": "Jhajjar",
-      "total_fires": 13
-    },
-    {
-      "state": "Punjab",
-      "district": "Gurdaspur",
       "total_fires": 11
     },
     {
       "state": "Punjab",
-      "district": "Hoshiarpur",
-      "total_fires": 10
-    },
-    {
-      "state": "Haryana",
-      "district": "Rohtak",
-      "total_fires": 8
+      "district": "Gurdaspur",
+      "total_fires": 9
     },
     {
       "state": "Haryana",
       "district": "Faridabad",
       "total_fires": 8
+    },
+    {
+      "state": "Punjab",
+      "district": "Hoshiarpur",
+      "total_fires": 8
+    },
+    {
+      "state": "Haryana",
+      "district": "Rohtak",
+      "total_fires": 7
     },
     {
       "state": "Punjab",
@@ -39,7 +39,7 @@
     {
       "state": "Haryana",
       "district": "Hisar",
-      "total_fires": 5
+      "total_fires": 4
     },
     {
       "state": "Haryana",
@@ -48,33 +48,18 @@
     },
     {
       "state": "Haryana",
-      "district": "Sonipat",
-      "total_fires": 4
-    },
-    {
-      "state": "Haryana",
-      "district": "Jind",
-      "total_fires": 3
-    },
-    {
-      "state": "Haryana",
       "district": "Panipat",
       "total_fires": 3
     },
     {
-      "state": "Punjab",
-      "district": "Bathinda",
-      "total_fires": 2
-    },
-    {
-      "state": "Punjab",
-      "district": "Jalandhar",
-      "total_fires": 2
+      "state": "Haryana",
+      "district": "Sonipat",
+      "total_fires": 3
     },
     {
       "state": "Haryana",
       "district": "Ambala",
-      "total_fires": 2
+      "total_fires": 3
     },
     {
       "state": "Haryana",
@@ -83,13 +68,23 @@
     },
     {
       "state": "Haryana",
-      "district": "Kurukshetra",
+      "district": "Jind",
       "total_fires": 2
     },
     {
       "state": "Haryana",
       "district": "Gurugram",
       "total_fires": 2
+    },
+    {
+      "state": "Punjab",
+      "district": "Jalandhar",
+      "total_fires": 2
+    },
+    {
+      "state": "Punjab",
+      "district": "Bathinda",
+      "total_fires": 1
     },
     {
       "state": "Punjab",
@@ -102,13 +97,18 @@
       "total_fires": 1
     },
     {
+      "state": "Haryana",
+      "district": "Panchkula",
+      "total_fires": 1
+    },
+    {
       "state": "Punjab",
       "district": "Fazilka",
       "total_fires": 1
     }
   ],
   "state_totals": {
-    "punjab": 34,
-    "haryana": 58
+    "punjab": 30,
+    "haryana": 51
   }
 }
