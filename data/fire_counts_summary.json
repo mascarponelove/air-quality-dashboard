@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T17:14:31.404832Z",
-  "total_fire_count": 81,
+  "last_updated": "2026-12-27T03:55:07.553779Z",
+  "total_fire_count": 83,
   "date_range": {
     "start": "2026-12-19",
     "end": "2026-12-26"
@@ -12,14 +12,14 @@
       "total_fires": 11
     },
     {
+      "state": "Haryana",
+      "district": "Faridabad",
+      "total_fires": 10
+    },
+    {
       "state": "Punjab",
       "district": "Gurdaspur",
       "total_fires": 9
-    },
-    {
-      "state": "Haryana",
-      "district": "Faridabad",
-      "total_fires": 8
     },
     {
       "state": "Punjab",
@@ -109,6 +109,6 @@
   ],
   "state_totals": {
     "punjab": 30,
-    "haryana": 51
+    "haryana": 53
   }
 }
