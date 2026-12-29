@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T21:55:12.152626Z",
+  "last_updated": "2026-12-29T05:39:18.938558Z",
   "total_fire_count": 93,
   "date_range": {
     "start": "2026-12-21",
@@ -63,7 +63,7 @@
     },
     {
       "state": "Haryana",
-      "district": "Gurugram",
+      "district": "Nuh",
       "total_fires": 2
     },
     {
@@ -77,13 +77,13 @@
       "total_fires": 2
     },
     {
-      "state": "Haryana",
-      "district": "Nuh",
+      "state": "Punjab",
+      "district": "Kapurthala",
       "total_fires": 2
     },
     {
-      "state": "Punjab",
-      "district": "Kapurthala",
+      "state": "Haryana",
+      "district": "Gurugram",
       "total_fires": 2
     },
     {
@@ -98,12 +98,12 @@
     },
     {
       "state": "Haryana",
-      "district": "Mahendragarh",
+      "district": "Yamunanagar",
       "total_fires": 1
     },
     {
       "state": "Punjab",
-      "district": "Fazilka",
+      "district": "Amritsar",
       "total_fires": 1
     }
   ],
