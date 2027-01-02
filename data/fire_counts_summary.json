@@ -1,9 +1,9 @@
 {
-  "last_updated": "2027-01-02T04:33:04.228494Z",
-  "total_fire_count": 76,
+  "last_updated": "2027-01-02T17:49:30.734188Z",
+  "total_fire_count": 69,
   "date_range": {
-    "start": "2026-12-25",
-    "end": "2027-01-01"
+    "start": "2026-12-26",
+    "end": "2027-01-02"
   },
   "top_districts": [
     {
@@ -14,7 +14,7 @@
     {
       "state": "Haryana",
       "district": "Faridabad",
-      "total_fires": 8
+      "total_fires": 6
     },
     {
       "state": "Haryana",
@@ -23,23 +23,13 @@
     },
     {
       "state": "Haryana",
-      "district": "Sonipat",
-      "total_fires": 5
-    },
-    {
-      "state": "Haryana",
-      "district": "Jhajjar",
-      "total_fires": 5
-    },
-    {
-      "state": "Haryana",
       "district": "Hisar",
       "total_fires": 4
     },
     {
       "state": "Haryana",
-      "district": "Jind",
-      "total_fires": 3
+      "district": "Jhajjar",
+      "total_fires": 4
     },
     {
       "state": "Haryana",
@@ -52,28 +42,28 @@
       "total_fires": 3
     },
     {
-      "state": "Haryana",
-      "district": "Fatehabad",
-      "total_fires": 3
-    },
-    {
       "state": "Punjab",
       "district": "Firozpur",
       "total_fires": 3
     },
     {
+      "state": "Haryana",
+      "district": "Jind",
+      "total_fires": 3
+    },
+    {
+      "state": "Haryana",
+      "district": "Fatehabad",
+      "total_fires": 3
+    },
+    {
+      "state": "Haryana",
+      "district": "Sonipat",
+      "total_fires": 3
+    },
+    {
       "state": "Punjab",
       "district": "Patiala",
-      "total_fires": 2
-    },
-    {
-      "state": "Haryana",
-      "district": "Ambala",
-      "total_fires": 2
-    },
-    {
-      "state": "Haryana",
-      "district": "Gurugram",
       "total_fires": 2
     },
     {
@@ -88,7 +78,17 @@
     },
     {
       "state": "Haryana",
+      "district": "Palwal",
+      "total_fires": 1
+    },
+    {
+      "state": "Haryana",
       "district": "Mahendragarh",
+      "total_fires": 1
+    },
+    {
+      "state": "Haryana",
+      "district": "Ambala",
       "total_fires": 1
     },
     {
@@ -109,6 +109,6 @@
   ],
   "state_totals": {
     "punjab": 30,
-    "haryana": 46
+    "haryana": 39
   }
 }
